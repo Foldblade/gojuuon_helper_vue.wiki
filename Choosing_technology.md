@@ -8,6 +8,10 @@ PWA（Progressive web apps，渐进式 Web 应用）是一种普通网页或网�
 
 ### 前端
 
+#### Vue CLI
+
+Vue CLI 是一个基于 Vue.js 进行快速开发的完整系统，支持 PWA 。使用 Vue CLI ，将利于我们减少无用代码数，提升代码复用率。
+
 #### MDUI 框架
 
 MDUI 是一款基于 Google Material Design 设计语言的前端框架。它移动优先，可适配所有屏幕；使用纯 JavaScript 编写，没有任何依赖；包含了 Material Design 的19种主色主题、16种强调色主题以及1种夜间主题。MDUI 有着 齐全的文档，甚至还贴心地翻译了 Material Design 设计文档，使用 MDUI ，可以方便快捷地打造出由 Material Design 带来的、有着一致用户体验的网页或应用。
