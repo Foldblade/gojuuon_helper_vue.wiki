@@ -31,3 +31,4 @@
 服务器中需要 Web Server 以支持后端的运行。开发过程中，我们使用本地的 WAMP （Windows + Apache + MySQL + PHP） 或 XAMPP（Windows / Linux + Apache + MySQL + PHP）环境。生产环境中我们采用 LNMP （Linux + Nginx + MySQL + PHP）环境。
 
 硬件可租用云服务器。
+
